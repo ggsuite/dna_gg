@@ -48,7 +48,8 @@ Until the run ends, look every minute at
 `<org>/<repo> <url>` per pull request that waits for a manual merge, and
 prints `Merge manually: <url> (<org>/<repo>)` in the output.
 
-For every new pull request:
+For every pull request not handled yet — the file only grows, and a run
+that continues keeps it:
 
 1. Read its state:
 
@@ -58,7 +59,15 @@ For every new pull request:
 
 2. Green means: `state` is `OPEN`, `mergeable` is `MERGEABLE`,
    `mergeStateStatus` is `CLEAN`, and every check in `statusCheckRollup`
-   ended with `SUCCESS`, `NEUTRAL` or `SKIPPED` — or there is no check
+   ended with `SUCCESS`, `NEUTRAL` or `SKIPPED`. No check counts as green
+   only when the repo has no workflow that could run one:
+
+   ```bash
+   gh api repos/<org>/<repo>/actions/workflows --jq .total_count
+   ```
+
+   With a workflow and no check yet, the checks have not started: look
+   again a minute later
 3. Green and the user allowed it: merge it with
    `gh pr merge <url> --squash` and tell the user. Never pass
    `--delete-branch`: gg deletes the branch after the merge
