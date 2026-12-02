@@ -5,7 +5,7 @@
       "name": "base",
       "package": "helix",
       "ecosystem": null,
-      "resolvedVersion": "1.18.0",
+      "resolvedVersion": "1.19.0",
       "via": null,
       "hash": "0x6883da335b415f9d"
     },
@@ -39,7 +39,7 @@
       "ecosystem": null,
       "resolvedVersion": null,
       "via": null,
-      "hash": "0x69460d3415cdf522"
+      "hash": "0x96aaf13ac9656b2c"
     }
   ],
   "claude": {
@@ -47,14 +47,14 @@
     "claudeMdFromDna": true,
     "blockHash": "0x24c24315d2f20621"
   },
-  "baseVersion": "1.18.0",
+  "baseVersion": "1.19.0",
   "baseHash": "0x6883da335b415f9d",
   "configHash": "0xa7961b8402376e53",
   "gitignoreHash": "0x5dca9f67d6a179c6",
   "instances": [
     {
       "path": ".claude/CLAUDE_dna_gg.md",
-      "hash": "0x4bb650f323b19657"
+      "hash": "0xd188445aa7a41937"
     },
     {
       "path": ".claude/skills/gg-cleanup/SKILL.md",
@@ -63,6 +63,10 @@
     {
       "path": ".claude/skills/gg-commit/SKILL.md",
       "hash": "0x73f7b066afd0d319"
+    },
+    {
+      "path": ".claude/skills/gg-maintain/SKILL.md",
+      "hash": "0xa165aa0063f4110b"
     },
     {
       "path": ".claude/skills/gg-publish/SKILL.md",
@@ -82,7 +86,7 @@
     },
     {
       "path": ".claude/skills/gg/SKILL.md",
-      "hash": "0x99fd7df2f7156e96"
+      "hash": "0xffa2271d6c2931cb"
     },
     {
       "path": ".claude/skills/index/SKILL.md",
@@ -102,7 +106,7 @@
     },
     {
       "path": "doc/de/guides/develop-guide.md",
-      "hash": "0x5eb66576df8854e4"
+      "hash": "0x53827862f14e8c67"
     },
     {
       "path": "doc/de/guides/develop-without-ai-guide.md",
@@ -170,7 +174,7 @@
     },
     {
       "path": "doc/en/guides/develop-guide.md",
-      "hash": "0x84e26705681de36f"
+      "hash": "0x9c5efd49179fa061"
     },
     {
       "path": "doc/en/guides/develop-without-ai-guide.md",
@@ -242,7 +246,7 @@
     },
     {
       "path": "doc/fa/guides/develop-guide.md",
-      "hash": "0xcf8bb7f4cc406679"
+      "hash": "0x9056793a8abe1ea6"
     },
     {
       "path": "doc/fa/guides/develop-without-ai-guide.md",
