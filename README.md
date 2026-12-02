@@ -52,6 +52,9 @@ All skills of this layer are prefixed with `gg-`:
   and opens the pull requests, printing their URLs
 - `/gg-publish` — releases the ticket
 - `/gg-cleanup` — removes what the ticket left behind
+- `/gg-maintain` — runs `gg do maintain` for the ocean, outside a ticket,
+  and merges the pull requests that need a manual merge once their checks
+  are green and the user allowed it
 
 ## Scripts
 
