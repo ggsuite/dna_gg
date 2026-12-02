@@ -1,12 +1,12 @@
 # Changelog
 
-## Unreleased
+## 2.1.0 - 2026-12-02
 
 ### Added
 
 - The skill `/gg-maintain`: runs `gg do maintain` for the ocean, names the
-  repos whose pull requests need a manual merge, watches the run and merges
-  each green pull request once the user allowed it, else prints its link
+repos whose pull requests need a manual merge, watches the run and merges
+each green pull request once the user allowed it, else prints its link
 
 ## 2.0.0 - 2026-11-26
 
