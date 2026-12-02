@@ -39,7 +39,7 @@
       "ecosystem": null,
       "resolvedVersion": null,
       "via": null,
-      "hash": "0x96aaf13ac9656b2c"
+      "hash": "0x8c664a4f79d53ae8"
     }
   ],
   "claude": {
@@ -66,7 +66,7 @@
     },
     {
       "path": ".claude/skills/gg-maintain/SKILL.md",
-      "hash": "0xa165aa0063f4110b"
+      "hash": "0x829cde197034d0dd"
     },
     {
       "path": ".claude/skills/gg-publish/SKILL.md",
