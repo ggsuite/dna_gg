@@ -5,7 +5,7 @@
       "name": "base",
       "package": "helix",
       "ecosystem": null,
-      "resolvedVersion": "1.18.0",
+      "resolvedVersion": "1.19.0",
       "via": null,
       "hash": "0x6883da335b415f9d"
     },
@@ -34,6 +34,14 @@
       "hash": "0x22444a547c485b79"
     },
     {
+      "name": "dna-clean-code",
+      "package": "@ggdna/dna-clean-code",
+      "ecosystem": "node",
+      "resolvedVersion": "0.6.1",
+      "via": null,
+      "hash": "0xdc7a51cc34ac59ea"
+    },
+    {
       "name": "self",
       "package": null,
       "ecosystem": null,
@@ -47,14 +55,18 @@
     "claudeMdFromDna": true,
     "blockHash": "0x24c24315d2f20621"
   },
-  "baseVersion": "1.18.0",
+  "baseVersion": "1.19.0",
   "baseHash": "0x6883da335b415f9d",
-  "configHash": "0xa7961b8402376e53",
+  "configHash": "0xdd10780e8241b260",
   "gitignoreHash": "0x5dca9f67d6a179c6",
   "instances": [
     {
       "path": ".claude/CLAUDE_dna_gg.md",
       "hash": "0xd188445aa7a41937"
+    },
+    {
+      "path": ".claude/skills/code/SKILL.md",
+      "hash": "0x6d81fc625996e1bf"
     },
     {
       "path": ".claude/skills/gg-cleanup/SKILL.md",
@@ -77,6 +89,10 @@
       "hash": "0xe9bf8d2d00371cf3"
     },
     {
+      "path": ".claude/skills/gg-review-architecture/SKILL.md",
+      "hash": "0x48b68dee65cc4401"
+    },
+    {
       "path": ".claude/skills/gg-review/SKILL.md",
       "hash": "0x638bf80cb59c76b7"
     },
@@ -97,12 +113,40 @@
       "hash": "0xd62a3f4ca9cbd6ed"
     },
     {
+      "path": ".claude/skills/review-heavy/SKILL.md",
+      "hash": "0x02adf36ffe7312a1"
+    },
+    {
+      "path": ".claude/skills/review-light/SKILL.md",
+      "hash": "0xee0d59c113a8416e"
+    },
+    {
+      "path": ".claude/skills/test/SKILL.md",
+      "hash": "0x6409a7e3378b680c"
+    },
+    {
       "path": ".github/workflows/quick_check.yaml",
       "hash": "0xf3320fb8f530a565"
     },
     {
       "path": ".pubignore",
       "hash": "0xd5aab864e37f7426"
+    },
+    {
+      "path": "doc/de/guides/architecture-guide.md",
+      "hash": "0xabffbc1c876608dd"
+    },
+    {
+      "path": "doc/de/guides/code-guide-dart.md",
+      "hash": "0x4e8072a194603e00"
+    },
+    {
+      "path": "doc/de/guides/code-guide-typescript.md",
+      "hash": "0x6a42a92d9b2c7f6a"
+    },
+    {
+      "path": "doc/de/guides/code-guide.md",
+      "hash": "0xebf4ef007d966a38"
     },
     {
       "path": "doc/de/guides/develop-guide.md",
@@ -115,6 +159,14 @@
     {
       "path": "doc/de/guides/for-ai/ai-dev-guide.md",
       "hash": "0x2d325461d88d3bc8"
+    },
+    {
+      "path": "doc/de/guides/for-ai/ai-review-guide.md",
+      "hash": "0x88d7aa4c71bf481b"
+    },
+    {
+      "path": "doc/de/guides/for-ai/review-heavy-guide.md",
+      "hash": "0xdaca4f0adb936279"
     },
     {
       "path": "doc/de/guides/index-guide.md",
@@ -173,6 +225,34 @@
       "hash": "0xeec2b8d90a1fdcdc"
     },
     {
+      "path": "doc/de/guides/test-guide-dart.md",
+      "hash": "0x9f3eeb227208ef72"
+    },
+    {
+      "path": "doc/de/guides/test-guide-typescript.md",
+      "hash": "0x0b52dfdd472102e8"
+    },
+    {
+      "path": "doc/de/guides/test-guide.md",
+      "hash": "0xd2dfd43f1305d834"
+    },
+    {
+      "path": "doc/en/guides/architecture-guide.md",
+      "hash": "0x418a3568112ae52f"
+    },
+    {
+      "path": "doc/en/guides/code-guide-dart.md",
+      "hash": "0x2f38fb84b1571e48"
+    },
+    {
+      "path": "doc/en/guides/code-guide-typescript.md",
+      "hash": "0xf0951cd8495d3fb4"
+    },
+    {
+      "path": "doc/en/guides/code-guide.md",
+      "hash": "0x7a61f5b227ec9067"
+    },
+    {
       "path": "doc/en/guides/develop-guide.md",
       "hash": "0x9c5efd49179fa061"
     },
@@ -183,6 +263,14 @@
     {
       "path": "doc/en/guides/for-ai/ai-dev-guide.md",
       "hash": "0xc735ffd07006ba0d"
+    },
+    {
+      "path": "doc/en/guides/for-ai/ai-review-guide.md",
+      "hash": "0x1019ecad1e044bcb"
+    },
+    {
+      "path": "doc/en/guides/for-ai/review-heavy-guide.md",
+      "hash": "0x556635f9329c4fc1"
     },
     {
       "path": "doc/en/guides/index-guide.md",
@@ -241,8 +329,36 @@
       "hash": "0x836d4ca942a58b9c"
     },
     {
+      "path": "doc/en/guides/test-guide-dart.md",
+      "hash": "0xf8a7ef9cc8e7697a"
+    },
+    {
+      "path": "doc/en/guides/test-guide-typescript.md",
+      "hash": "0xe8102a930f18e946"
+    },
+    {
+      "path": "doc/en/guides/test-guide.md",
+      "hash": "0x8c2d37f5e599c17e"
+    },
+    {
       "path": "doc/en/templates/index-template.jsonc",
       "hash": "0x16c3a8d50c72ed6d"
+    },
+    {
+      "path": "doc/fa/guides/architecture-guide.md",
+      "hash": "0xb6d35f26fab231e0"
+    },
+    {
+      "path": "doc/fa/guides/code-guide-dart.md",
+      "hash": "0x8d3c7129e3ccb6dd"
+    },
+    {
+      "path": "doc/fa/guides/code-guide-typescript.md",
+      "hash": "0x646136104b278546"
+    },
+    {
+      "path": "doc/fa/guides/code-guide.md",
+      "hash": "0x3ad3601073dd9c5d"
     },
     {
       "path": "doc/fa/guides/develop-guide.md",
@@ -255,6 +371,14 @@
     {
       "path": "doc/fa/guides/for-ai/ai-dev-guide.md",
       "hash": "0xecb285f739cdd063"
+    },
+    {
+      "path": "doc/fa/guides/for-ai/ai-review-guide.md",
+      "hash": "0x08cb1a6df75809c1"
+    },
+    {
+      "path": "doc/fa/guides/for-ai/review-heavy-guide.md",
+      "hash": "0x9329a247d8db32f5"
     },
     {
       "path": "doc/fa/guides/index-guide.md",
@@ -311,6 +435,18 @@
     {
       "path": "doc/fa/guides/setup-github-guide.md",
       "hash": "0xff87e8351853abc8"
+    },
+    {
+      "path": "doc/fa/guides/test-guide-dart.md",
+      "hash": "0x1388ccba6dd77ea8"
+    },
+    {
+      "path": "doc/fa/guides/test-guide-typescript.md",
+      "hash": "0x5ca1d86d25eceffa"
+    },
+    {
+      "path": "doc/fa/guides/test-guide.md",
+      "hash": "0xf3cff2d63670a4da"
     },
     {
       "path": "scripts/setup-github-repo.js",
