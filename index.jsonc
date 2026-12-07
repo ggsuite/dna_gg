@@ -27,6 +27,7 @@
       "dna_install": "parent layer: install overview",
       "dna_index": "parent layer: index-guide, index-template, /index",
       "dna_github": "parent layer: repo setup, quick check workflow",
+      "dna_clean_code": "parent layer: code, test and review guides, /review-light for /gg-review",
     },
 
     // "<repo-b>": "why / API"

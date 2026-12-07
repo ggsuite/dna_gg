@@ -10,14 +10,22 @@
   // The parent DNAs. dna_install brings the install overview this layer
   // extends with the gg install guides, dna_index the index conventions
   // every gg repo follows, dna_github the GitHub repo setup and the quick
-  // check workflow. Parents first, this layer wins.
+  // check workflow, dna_clean_code the code, test and review guides with
+  // the /review-light skill that /gg-review and the ai-dev-guide call.
+  // Parents first, this layer wins.
+  //
+  // dna_clean_code is meant to be orthogonal and inherited by the
+  // umbrella layer of each organization. It is a parent here anyway: gg
+  // builds the .claude/ folder of a ticket workspace from this layer
+  // alone, so without it /gg-review would call a skill the workspace
+  // does not have. The umbrella layers that list both get the same files.
   //
   // dna_scripts is deliberately not a parent: this layer calls exactly one
   // of its scripts — `delete-feature-branch.js` from the /gg-cleanup skill —
   // and carries its own copy of it under dna/scripts/ instead. A consumer
   // that wants the full script set lists dna_scripts itself; the copies
   // here are byte-identical, so having both layers changes nothing.
-  "layers": ["dna_install", "dna_index", "dna_github"],
+  "layers": ["dna_install", "dna_index", "dna_github", "dna_clean_code"],
 
   // dna/_vars.json names the quick check pipeline every gg repo runs, so
   // the layers below need not set it again. The copyright holder, the

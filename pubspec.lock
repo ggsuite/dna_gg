@@ -97,6 +97,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.0.8"
+  dna_clean_code:
+    dependency: "direct main"
+    description:
+      name: dna_clean_code
+      sha256: b921d812836a57802cbd32cdab593b3956a074e4dc340f2975b7fb0d6636cd15
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.6.1"
   dna_github:
     dependency: "direct main"
     description:

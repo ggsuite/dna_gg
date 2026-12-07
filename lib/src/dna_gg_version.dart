@@ -9,4 +9,4 @@
 // coverage:ignore-file
 
 /// The version of the `dna_gg` package.
-const String dnaGgVersion = '2.1.0';
+const String dnaGgVersion = '2.2.0';

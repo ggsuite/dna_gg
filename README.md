@@ -79,8 +79,13 @@ layers into the project's `.pubignore`.
 ## Layers
 
 Builds on [dna_install](https://github.com/ggdna/dna_install) for the
-install overview and [dna_index](https://github.com/ggdna/dna_index) for
-the repo index every gg repo keeps.
+install overview, [dna_index](https://github.com/ggdna/dna_index) for
+the repo index every gg repo keeps,
+[dna_github](https://github.com/ggdna/dna_github) for the GitHub repo
+setup and the quick check workflow, and
+[dna_clean_code](https://github.com/ggdna/dna_clean_code) for the code,
+test and review guides with the `/review-light` skill that `/gg-review`
+calls.
 
 It extends the `@tooling` section of the install overview through
 `dna/doc/en/guides/install-guide.overrides.md`: it adds `Install gg` and

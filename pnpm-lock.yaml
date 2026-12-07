@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@ggdna/dna-clean-code':
+        specifier: ^0.6.1
+        version: 0.6.1
       '@ggdna/dna-github':
         specifier: ^0.3.0
         version: 0.3.0
@@ -26,6 +29,10 @@ importers:
         version: 3.10.1
 
 packages:
+
+  '@ggdna/dna-clean-code@0.6.1':
+    resolution: {integrity: sha512-DMp/oZRT4Ev+BzNf9amQr/E2igjChx6rSAMfkzoK0jtwPTYaZ+/LqNI4h/a3CwUOXGIjq7Q5iliyNTPLPaFPGw==}
+    engines: {node: '>=24'}
 
   '@ggdna/dna-github@0.3.0':
     resolution: {integrity: sha512-QzNw45UnVHOeldmRn6X7GwvQhUlbTTO6ABOwGa2uYtwkiJGWhYmL1c+xufCu6Ie8Sdz/Me3ZiZYEN+a3wFD4nA==}
@@ -51,6 +58,8 @@ packages:
     resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
 
 snapshots:
+
+  '@ggdna/dna-clean-code@0.6.1': {}
 
   '@ggdna/dna-github@0.3.0': {}
 

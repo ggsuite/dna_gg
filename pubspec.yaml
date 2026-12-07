@@ -1,12 +1,13 @@
 name: dna_gg
 description: "DNA layer: gg CLI workflow guides, repo setup scripts and CI check"
-version: 2.1.0
+version: 2.2.0
 repository: https://github.com/ggsuite/dna_gg.git
 
 environment:
   sdk: ">=3.14.0 <4.0.0"
 
 dependencies:
+  dna_clean_code: ^0.6.1
   dna_github: ^0.3.0
   dna_index: ^0.4.0
   dna_install: ^0.5.0
