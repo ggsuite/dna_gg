@@ -57,15 +57,19 @@ output, so pass the URLs on:
 - Print every URL to the user, one line per repo: `<repo>: <url>`. Name
   each repo that gg reports as `No pull request for <repo>`, with the
   reason
-- Do not open the pull requests in the browser — print the URLs and leave
-  opening them to the user.
+- Then ask the user whether to open all pull requests in the browser,
+  for example: `Open all 3 pull requests in the browser?`. When the user
+  agrees, open each URL in a tab of its own: `open <url> …` on macOS,
+  `xdg-open <url>` per URL on Linux, `start "" <url>` per URL on Windows.
+  When the user declines, leave it at the URLs.
 
 ## @changes 4. Review the changes
 
 Load the `/review-light` skill and execute it.
 
 A fix goes through `/gg-commit` and `/gg-push`, then run `gg do review`
-again. Print its pull request URLs as in step 3. Update the blog post of
+again. Print its pull request URLs and offer to open them as in
+step 3. Update the blog post of
 the repo when the fix changes what it describes.
 
 ## @publish 5. Print the publish commands
@@ -90,4 +94,4 @@ the commands again after every new `gg do review`.
 - Never start `gg do review` without the user's confirmation.
 - Always print the pull request URLs after `gg do review`.
 - Always end the review with the `gg do publish` commands.
-- Never open a pull request in the browser on your own.
+- Never open a pull request in the browser without asking the user first.

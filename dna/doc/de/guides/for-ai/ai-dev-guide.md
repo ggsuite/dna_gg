@@ -387,8 +387,9 @@ gg do review
 ```
 
 gg legt für jedes Repo Pull Requests an und gibt die URLs im Terminal aus.
-Jede URL an den Nutzer ausgeben, eine Zeile pro Repo. Die Pull Requests
-nicht im Browser öffnen – das dem Nutzer überlassen.
+Jede URL an den Nutzer ausgeben, eine Zeile pro Repo. Danach den Nutzer
+fragen, ob alle Pull Requests im Browser geöffnet werden sollen, und jeden
+nur dann in einem eigenen Tab öffnen, wenn der Nutzer zustimmt.
 
 Danach den Skill review-light laden und ausführen.
 
