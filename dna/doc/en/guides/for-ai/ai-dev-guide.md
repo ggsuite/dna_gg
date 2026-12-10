@@ -369,8 +369,9 @@ gg do review
 ```
 
 gg creates pull requests for each repo and prints the URLs to the
-terminal. Print every URL to the user, one line per repo. Do not open the
-pull requests in the browser — leave that to the user.
+terminal. Print every URL to the user, one line per repo. Then ask the
+user whether to open all pull requests in the browser, and open each of
+them in a tab of its own only when the user agrees.
 
 Afterwards load the review-light skill and execute it.
 
