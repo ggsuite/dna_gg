@@ -374,6 +374,17 @@ requestها را در مرورگر باز نکنید — این را به کار
 
 پس از آن مهارت review-light را بارگذاری و اجرا کنید.
 
+بازبینی را با فرمان‌های انتشار به پایان برسانید، با ریشه واقعی workspace و
+پوشه تیکت پر شده، تا کاربر بتواند به محض سبز شدن pull requestها بلافاصله
+منتشر کند (ببینید [انتشار](#publish)):
+
+```bash
+cd ~/dev/ # workspace root
+gg do publish -i fix_login_crash
+```
+
+پس از هر `gg do review` جدید دوباره آن‌ها را چاپ کنید.
+
 ## @publish-2 انتشار (Publish) <a id="publish"></a>
 
 - `mergeMessage` و `versionIncrement` را در `.gg/publish_config.json` هر

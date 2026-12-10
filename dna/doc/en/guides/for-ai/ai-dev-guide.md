@@ -374,6 +374,17 @@ pull requests in the browser — leave that to the user.
 
 Afterwards load the review-light skill and execute it.
 
+End the review with the publish commands, filled in with the real
+workspace root and ticket folder, so the user can publish right away once
+the pull requests are green (see [Publish](#publish)):
+
+```bash
+cd ~/dev/ # workspace root
+gg do publish -i fix_login_crash
+```
+
+Print them again after every new `gg do review`.
+
 ## @publish-2 Publish
 
 - Check `mergeMessage` and `versionIncrement` in `.gg/publish_config.json`

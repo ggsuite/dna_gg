@@ -392,6 +392,18 @@ nicht im Browser öffnen – das dem Nutzer überlassen.
 
 Danach den Skill review-light laden und ausführen.
 
+Das Review mit den Publish-Befehlen abschließen, mit dem echten
+Workspace-Wurzelordner und Ticket-Ordner ausgefüllt, damit der Nutzer
+direkt veröffentlichen kann, sobald die Pull Requests grün sind (siehe
+[Veröffentlichen](#publish)):
+
+```bash
+cd ~/dev/ # workspace root
+gg do publish -i fix_login_crash
+```
+
+Nach jedem erneuten `gg do review` wieder ausgeben.
+
 ## @publish-2 Veröffentlichen <a id="publish"></a>
 
 - `mergeMessage` und `versionIncrement` in `.gg/publish_config.json` jedes

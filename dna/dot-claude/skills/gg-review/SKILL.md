@@ -1,6 +1,6 @@
 ---
 name: gg-review
-description: Writes the blog posts of the ticket, opens the pull requests with `gg do review` and prints their URLs, and reviews the changes. Use when the user says "/gg-review" or asks to review the current ticket.
+description: Writes the blog posts of the ticket, opens the pull requests with `gg do review` and prints their URLs, reviews the changes, and ends with the `gg do publish` commands. Use when the user says "/gg-review" or asks to review the current ticket.
 ---
 
 # Review
@@ -68,6 +68,20 @@ A fix goes through `/gg-commit` and `/gg-push`, then run `gg do review`
 again. Print its pull request URLs as in step 3. Update the blog post of
 the repo when the fix changes what it describes.
 
+## @publish 5. Print the publish commands
+
+End the review with the commands that publish the ticket, so the user can
+run them once the pull requests are green. Fill in the real workspace root
+and ticket folder:
+
+```bash
+cd ~/dev/ # workspace root
+gg do publish -i fix_login_crash
+```
+
+Point to `/gg-publish`, which checks `.gg/publish_config.json` first. Print
+the commands again after every new `gg do review`.
+
 ## @important Important
 
 - Never write a blog post in a repo without `doc/en/guides/blog-guide.md`.
@@ -75,4 +89,5 @@ the repo when the fix changes what it describes.
   the project management repo.
 - Never start `gg do review` without the user's confirmation.
 - Always print the pull request URLs after `gg do review`.
+- Always end the review with the `gg do publish` commands.
 - Never open a pull request in the browser on your own.
