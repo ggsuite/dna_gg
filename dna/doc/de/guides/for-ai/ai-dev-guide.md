@@ -432,3 +432,11 @@ Ein Publish löst die Abhängigkeiten auf (`dart pub get`, `<pm> install`) und
 analysiert; er aktualisiert nichts und führt die Tests nicht erneut aus –
 sie sind beim Commit bestanden. Nur die Constraints auf Repos, die dasselbe
 Ticket veröffentlicht, ändern sich.
+
+## @finish Das Ticket im Projektmanagement-Repo abschließen <a id="finish-the-ticket-in-the-project-management-repo"></a>
+
+Sobald der Nutzer meldet, dass der Publish durch ist: Hat das Ticket ein
+Projektmanagement-Repo, dem folgen, was dessen
+`doc/en/guides/pm-repo-guide.md` zum Abschließen eines Tickets nach dem
+Veröffentlichen sagt. Hat das Repo keinen solchen Leitfaden oder sagt er
+nichts dazu, nichts tun.

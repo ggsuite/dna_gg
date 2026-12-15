@@ -51,7 +51,8 @@ All skills of this layer are prefixed with `gg-`:
 - `/gg-review` — checks the scope of every repo, writes the blog posts
   and opens the pull requests, printing their URLs, offering to open them
   in the browser and, at the end, the `gg do publish` commands
-- `/gg-publish` — releases the ticket
+- `/gg-publish` — releases the ticket and finishes it afterwards as the
+  guide of its project management repo says
 - `/gg-cleanup` — removes what the ticket left behind
 - `/gg-maintain` — runs `gg do maintain` for the ocean, outside a ticket,
   and merges the pull requests that need a manual merge once their checks

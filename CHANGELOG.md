@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- After the publish, follow what the `pm-repo-guide.md` of the ticket's
+project management repo says about finishing a ticket: a new section
+`@finish` in the development guide for AIs and in `/gg-publish`
+
 ## 2.4.0 - 2026-12-10
 
 ## 2.3.0 - 2026-12-10
