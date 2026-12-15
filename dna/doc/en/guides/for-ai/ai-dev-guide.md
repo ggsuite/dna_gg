@@ -411,3 +411,10 @@ A publish resolves the dependencies (`dart pub get`, `<pm> install`) and
 analyzes; it upgrades nothing and does not run the tests again — they
 passed at the commit. Only the constraints on repos the same ticket
 publishes change.
+
+## @finish Finish the ticket in the project management repo
+
+Once the user reports that the publish went through: if the ticket has a
+project management repo, follow what its `doc/en/guides/pm-repo-guide.md`
+says about finishing a ticket after it is published. If the repo has no
+such guide, or the guide says nothing about it, do nothing.
