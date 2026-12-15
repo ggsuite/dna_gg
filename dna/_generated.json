@@ -47,7 +47,7 @@
       "ecosystem": null,
       "resolvedVersion": null,
       "via": null,
-      "hash": "0x8c664a4f79d53ae8"
+      "hash": "0xe84d896487b255ab"
     }
   ],
   "claude": {
@@ -82,7 +82,7 @@
     },
     {
       "path": ".claude/skills/gg-publish/SKILL.md",
-      "hash": "0x74f377eecaeed44f"
+      "hash": "0xf6b2928d0932570e"
     },
     {
       "path": ".claude/skills/gg-push/SKILL.md",
@@ -94,7 +94,7 @@
     },
     {
       "path": ".claude/skills/gg-review/SKILL.md",
-      "hash": "0x638bf80cb59c76b7"
+      "hash": "0x7a63025ca8e28917"
     },
     {
       "path": ".claude/skills/gg-ticket/SKILL.md",
@@ -102,7 +102,7 @@
     },
     {
       "path": ".claude/skills/gg/SKILL.md",
-      "hash": "0xffa2271d6c2931cb"
+      "hash": "0xaf1254293a825e33"
     },
     {
       "path": ".claude/skills/index/SKILL.md",
@@ -158,7 +158,7 @@
     },
     {
       "path": "doc/de/guides/for-ai/ai-dev-guide.md",
-      "hash": "0x2d325461d88d3bc8"
+      "hash": "0x21982672cbf2cf44"
     },
     {
       "path": "doc/de/guides/for-ai/ai-review-guide.md",
@@ -262,7 +262,7 @@
     },
     {
       "path": "doc/en/guides/for-ai/ai-dev-guide.md",
-      "hash": "0xc735ffd07006ba0d"
+      "hash": "0x16098ff51beb80c2"
     },
     {
       "path": "doc/en/guides/for-ai/ai-review-guide.md",
@@ -370,7 +370,7 @@
     },
     {
       "path": "doc/fa/guides/for-ai/ai-dev-guide.md",
-      "hash": "0xecb285f739cdd063"
+      "hash": "0xa60527838604e2d7"
     },
     {
       "path": "doc/fa/guides/for-ai/ai-review-guide.md",
