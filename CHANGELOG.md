@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.4.2 - 2026-12-17
+
+### Added
+
+- Right after a successful `gg do push`, follow what the
+`pm-repo-guide.md` of the ticket's project management repo says to do
+once a ticket is pushed, and commit and push again if that changed
+files: a new section `@pushed` in the development guide for AIs and in
+`/gg-push`
+
 ## 2.4.1 - 2026-12-15
 
 ### Added

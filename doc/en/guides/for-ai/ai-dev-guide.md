@@ -345,6 +345,14 @@ included, arrive through the nightly build (`gg do maintain --nightly`).
 Does the ticket need a newer version of a dependency right away? Raise
 its constraint as part of the change, or run `gg do push --upgrade`.
 
+## After the push
+
+Right after a successful `gg do push`: if the ticket has a project
+management repo, follow what its `doc/en/guides/pm-repo-guide.md` says to
+do once a ticket is pushed. If the repo has no such guide, or the guide
+says nothing about it, do nothing. If that changed files, commit and push
+again.
+
 ## Review
 
 Check the diff of every repo of the ticket against its scope first (see

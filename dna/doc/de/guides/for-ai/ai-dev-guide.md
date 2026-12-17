@@ -361,6 +361,15 @@ Braucht das Ticket sofort eine neuere Version einer Abhängigkeit? Deren
 Constraint als Teil der Änderung anheben oder `gg do push --upgrade`
 ausführen.
 
+## @pushed Nach dem Push <a id="after-the-push"></a>
+
+Gleich nach einem erfolgreichen `gg do push`: Hat das Ticket ein
+Projektmanagement-Repo, dem folgen, was dessen
+`doc/en/guides/pm-repo-guide.md` dazu sagt, was zu tun ist, sobald ein
+Ticket gepusht ist. Hat das Repo keinen solchen Leitfaden oder sagt er
+nichts dazu, nichts tun. Hat das Dateien geändert, committen und erneut
+pushen.
+
 ## @review Review
 
 Zuerst den Diff jedes Repos des Tickets gegen seinen Scope prüfen (siehe
