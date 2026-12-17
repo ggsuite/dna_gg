@@ -47,7 +47,8 @@ All skills of this layer are prefixed with `gg-`:
 - `/gg-ticket` — creates a ticket, adds the repos it needs and keeps
   every repo in its scope
 - `/gg-commit` — proposes a message and commits through `gg do commit`
-- `/gg-push` — pushes the ticket branches
+- `/gg-push` — pushes the ticket branches and then does what the guide
+  of its project management repo says to do once a ticket is pushed
 - `/gg-review` — checks the scope of every repo, writes the blog posts
   and opens the pull requests, printing their URLs, offering to open them
   in the browser and, at the end, the `gg do publish` commands
